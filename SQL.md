@@ -208,7 +208,7 @@ one row, not two (use `GROUP_CONCAT` to see all of them, as in Q4 and Q8).
 SELECT c.rec_id, c.I010_SAC AS sac, c.I010_SIC AS sic, c.I161_Tn AS track, c.I220_ACAddr AS icao,
        c.I240_TId AS callsign, c.I070_Mode3A AS squawk, c.I090_FL AS fl,
        b40.MCP_ALT AS sel_alt, b44.WIND_SPEED AS wind, b50.TAS AS tas, b60.IAS AS ias, b60.MACH AS mach,
-       b0.BDS AS other_bds, rds.DOP AS doppler, sp.SP AS sp, re.VAL AS re
+       b0.BDS AS other_bds, rds.DOP AS doppler, sp.SP AS sp, re.ERR_ERR AS re
 FROM cat048 c
 LEFT JOIN cat048_I250_BDS40 b40 ON b40.rec_id = c.rec_id AND b40.reg_idx = 0
 LEFT JOIN cat048_I250_BDS44 b44 ON b44.rec_id = c.rec_id AND b44.reg_idx = 0
