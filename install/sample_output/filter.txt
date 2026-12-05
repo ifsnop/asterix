@@ -2270,7 +2270,153 @@ CAT048:I260:MTE                                              Multiple Threat Enc
 CAT048:I260:TTI                                              Threat Type Indicator
 CAT048:I260:TID                                              Threat Identity Data
 CAT048:ISP:SP                                                SP
-CAT048:IRE:VAL                                               
+CAT048:IRE:M5                                                M5
+CAT048:IRE:ID                                                ID
+CAT048:IRE:DA                                                DA
+CAT048:IRE:M1                                                M1
+CAT048:IRE:M2                                                M2
+CAT048:IRE:M3                                                M3
+CAT048:IRE:MC                                                MC
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:PIN                                               PIN Code
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:NAV                                               Validity of NAT
+CAT048:IRE:NAT                                               National Origin
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:MIS                                               Mission Code
+CAT048:IRE:LAT                                               Latitude in WGS 84
+CAT048:IRE:LON                                               Longitude in WGS 84
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:RES                                               Resolution with which the GNSS-derived Altitude (GA) is reported
+CAT048:IRE:GA                                                GNSS-derived Altitude of target, expressed as height above WGS 84 ellipsoid
+CAT048:IRE:V                                                 V
+CAT048:IRE:G                                                 G
+CAT048:IRE:L                                                 L
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:EM1                                               Extended Mode 1 Code in Octal Representation
+CAT048:IRE:TOS                                               Time Offset for POS and GA
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:XP                                                X-pulse from Mode 5 PIN Reply/Report
+CAT048:IRE:X5                                                X-pulse from Mode 5 Data Reply or Report
+CAT048:IRE:XC                                                X-pulse from Mode C Reply
+CAT048:IRE:X3                                                X-pulse from Mode 3/A Reply
+CAT048:IRE:X2                                                X-pulse from Mode 2 Reply
+CAT048:IRE:X1                                                X-pulse from Mode 1 Reply
+CAT048:IRE:M5                                                M5
+CAT048:IRE:ID                                                ID
+CAT048:IRE:DA                                                DA
+CAT048:IRE:M1                                                M1
+CAT048:IRE:M2                                                M2
+CAT048:IRE:M3                                                M3
+CAT048:IRE:MC                                                MC
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:PIN                                               PIN Code
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:NOV                                               Validity of NO
+CAT048:IRE:NO                                                National Origin
+CAT048:IRE:LAT                                               Latitude in WGS 84
+CAT048:IRE:LON                                               Longitude in WGS 84
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:RES                                               Resolution with which the GNSS-derived Altitude (GA) is reported
+CAT048:IRE:GA                                                GNSS-derived Altitude of target, expressed as height above WGS 84 ellipsoid
+CAT048:IRE:V                                                 V
+CAT048:IRE:G                                                 G
+CAT048:IRE:L                                                 L
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:EM1                                               Extended Mode 1 Code in Octal Representation
+CAT048:IRE:TOS                                               Time Offset for POS and GA
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:XP                                                X-pulse from Mode 5 PIN Reply/Report
+CAT048:IRE:X5                                                X-pulse from Mode 5 Data Reply or Report
+CAT048:IRE:XC                                                X-pulse from Mode C Reply
+CAT048:IRE:X3                                                X-pulse from Mode 3/A Reply
+CAT048:IRE:X2                                                X-pulse from Mode 2 Reply
+CAT048:IRE:X1                                                X-pulse from Mode 1 Reply
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:FOM                                               Figure of Merit. Position Accuracy as extracted and provided by a Mode 5 transponder.
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:FOEFRI                                            Indication Foe/Friend (Mode4)
+CAT048:IRE:FX                                                Extension indicator
+CAT048:IRE:SCO                                               Score
+CAT048:IRE:SCR                                               Signal/Clutter Ratio
+CAT048:IRE:RW                                                Range Width
+CAT048:IRE:AR                                                Ambiguous Range
+CAT048:IRE:ERR                                               Extended Range Report
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:SCN                                               Track / SCN Association
+CAT048:IRE:RC                                                Roll Call Component
+CAT048:IRE:AC                                                All Call Component
+CAT048:IRE:SSR                                               SSR Component
+CAT048:IRE:PSR                                               PSR Component
+CAT048:IRE:PLOTNR                                            Unique reference to the associated plot record
+CAT048:IRE:ATL                                               ADS-B/Track Link
+CAT048:IRE:TRN                                               Turn State
+CAT048:IRE:PREDRHO                                           Predicted Range
+CAT048:IRE:PREDTHETA                                         Predicted Azimuth
+CAT048:IRE:EVOLRHOSTART                                      Predicted Closest Range
+CAT048:IRE:EVOLRHOEND                                        Predicted Largest Range
+CAT048:IRE:EVOLTHETASTART                                    Predicted Smallest Azimuth
+CAT048:IRE:EVOLTHETAEND                                      Predicted Largest Azimuth
+CAT048:IRE:NOISERHOSTART                                     Predicted Closest Range
+CAT048:IRE:NOISERHOEND                                       Predicted Largest Range
+CAT048:IRE:NOISETHETASTART                                   Predicted Smallest Azimuth
+CAT048:IRE:NOISETHETAEND                                     Predicted Largest Azimuth
+CAT048:IRE:PREDTIME                                          Predicted Detection Time
+CAT048:IRE:TYPE                                              Type of Message Protocol
+CAT048:IRE:ORIGIN                                            Frame Detection
+CAT048:IRE:STATE                                             Frame state at aircraft release
+CAT048:IRE:LS                                                Lockout State
+CAT048:IRE:LOCTIM                                            Lockout Time
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:TCOUNT1                                           Number of scans with transient Mode 1 Code
+CAT048:IRE:TCODE1                                            Transient Mode 1 Code
+CAT048:IRE:TCOUNT2                                           Number of scans with transient Mode 2 Code
+CAT048:IRE:TCODE2                                            Transient Mode 2 Code
+CAT048:IRE:TCOUNT3                                           Number of scans with transient Mode 3 Code
+CAT048:IRE:TCODE3                                            Transient Mode 3 Code
+CAT048:IRE:ACQI                                              Acquisition Status Indicator
+CAT048:IRE:TRKUPDCTR                                         Track Update Counter
+CAT048:IRE:LASTTRKUPD                                        Time since last Track Update
+CAT048:IRE:SACADJS                                           SAC of the Adjacent Sensor
+CAT048:IRE:SICADJS                                           SIC of the Adjacent Sensor
+CAT048:IRE:TIMEOFDAYSCN                                      Absolute Timestamp in UTC Provided by the SCN
+CAT048:IRE:DATAUSE                                           Use of Adjacent Sensor Data
+CAT048:IRE:DRNA                                              DRN Availability
+CAT048:IRE:DRN                                               Duplicate Address Reference Number uniquely identifying
+CAT048:IRE:TES                                               Track Extrapolation Source
+CAT048:IRE:IR                                                Identity Requested during latest scan
+CAT048:IRE:M3A                                               Age of Mode 3/A Code (I048/070)
+CAT048:IRE:PNB                                               Plot Number
+CAT048:IRE:TYPE                                              Reply Type
+CAT048:IRE:REPLYNBR                                          Unique reference to a plot record
+CAT048:IRE:SNB                                               Scan Number
+CAT048:IRE:Y1                                                First digit of year
+CAT048:IRE:Y2                                                Second digit of year
+CAT048:IRE:Y3                                                Third digit of year
+CAT048:IRE:Y4                                                Fourth digit of year
+CAT048:IRE:M1                                                First digit of month
+CAT048:IRE:M2                                                Second digit of month
+CAT048:IRE:D1                                                First digit of day
+CAT048:IRE:D2                                                Second digit of day
+CAT048:IRE:V                                                 V
+CAT048:IRE:G                                                 G
+CAT048:IRE:L                                                 L
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:ALTM2                                             Mode-2 Code in Octal Representation
+CAT048:IRE:V                                                 V
+CAT048:IRE:G                                                 G
+CAT048:IRE:L                                                 L
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:ALTM3                                             Mode-3/A Code in Octal Representation
+CAT048:IRE:V                                                 V
+CAT048:IRE:G                                                 G
+CAT048:IRE:ALTFL                                             Flight Level in Two's Complement Form
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:RCSDB                                             Radar Cross Section in Two’s Complement.
+CAT048:IRE:spare                                             Spare bits set to 0
+CAT048:IRE:RCSM                                              Radar Cross Section.
 CAT062:HDR:id                                                Record number in its packet (not unique)
 CAT062:HDR:cat                                               Category
 CAT062:HDR:length                                            Record length (bytes)

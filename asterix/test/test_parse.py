@@ -171,8 +171,9 @@ class AsterixParseTest(unittest.TestCase):
                                                  'SI': {'val': 0}})
 
     def test_ParseCAT048WithRE(self):
+        # record 1: I010 and RE with M4E (Extended Mode 4 Report, FOEFRI = 2); record 2: I010 only
         data = bytes.fromhex(
-            "30 00 0F 81 01 01 02 AA 55 03 7E 6D 80 AA 55"
+            "30 00 0F 81 01 01 02 AA 55 03 20 04 80 AA 55"
         )
         packets = asterix.parse(data)
 
@@ -180,6 +181,7 @@ class AsterixParseTest(unittest.TestCase):
         for packet in packets:
             self.assertEqual(packet["I010"]["SAC"]["val"], 170)
             self.assertEqual(packet["I010"]["SIC"]["val"], 85)
+        self.assertEqual(packets[0]["IRE"]["M4E"][0]["FOEFRI"]["val"], 2)
 
     def test_ParseCAT062CAT065(self):
         self.maxDiff = None

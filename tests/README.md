@@ -8,13 +8,14 @@ A change is ready when all jobs are green; when a golden output changes on purpo
 
 | What | Where | Catches |
 |---|---|---|
-| Expected outputs (legacy) | `install/test/test.sh` | changes in 11 reference outputs, memory leaks (valgrind) |
-| Golden outputs | `tests/run_tests.sh` section `golden` | any change in any output format: 13 inputs (`tests/cases.txt`) × 9 formats (`-Q` without its schema) × with/without `-LF` |
+| Expected outputs (legacy) | `install/test/test.sh` | changes in 13 reference outputs, memory leaks (valgrind) |
+| Golden outputs | `tests/run_tests.sh` section `golden` | any change in any output format: 14 inputs (`tests/cases.txt`) × 9 formats (`-Q` without its schema) × with/without `-LF` |
 | Consistency | `tests/tools/check_outputs.py` | `-jx` fields whose hex/mask/pos/val do not match the record bytes, wrong crc or fspec, duplicate keys; `-j`, `-jh`, `-je`, text and XML disagreeing with `-jx` |
 | MySQL output (`-Q`) | `tests/tools/check_sql.py` (section `sql`), `tests/sql/load_mysql.sh` | `-Q` rows or values that differ from `-j`, columns missing from the schema; SQL that MySQL 8 rejects, row counts that differ from `-j` records, example queries of `SQL.md` whose results changed (`tests/sql/doc_queries.expected`) |
 | Write-back | `tests/tools/roundtrip.py` | `-jx` values that cannot be edited with `hexdata[pos..] = (hex & ~mask) \| (value & mask)` and decoded back |
 | Input channels | `run_tests.sh` section `inputs` | stdin, UDP multicast (loopback), loop mode `-o` |
 | Robustness | `run_tests.sh` section `robustness` | crashes, hangs and sanitizer reports on malformed inputs (`tests/data/bad`), mutated inputs (`MUTANTS=dir`), `%` in file names |
+| Generated definitions | `run_tests.sh` section `specs` | an RE item in `install/config` that differs from what `asterix-specs-converter/asterixexpansion2xml.py` generates from its JSON (`asterix-specs-converter/expansions/generated.txt`), or an `asterix/config` copy that differs from `install/config` |
 | Command line | `run_tests.sh` section `cli` | `-h`, `-V`, option errors, `-L` vs `install/sample_output/filter.txt`, `-Q -L` schema vs `tests/golden/sql_schema`, record header fields in `-LF` (`HDR` lines, none, unknown) |
 | Unit tests | `tests/unit` (CMake, `ctest`) | bit extraction and encodings, `getLength` contract of every item of every category, parser edge cases, UAP selection, record headers, printf-equivalent helpers, regressions |
 | Fuzzing | `tests/fuzz/fuzz_parse.cpp` (libFuzzer) | crashes and sanitizer reports on arbitrary packets, every output format |
@@ -56,6 +57,8 @@ The tools only need Python 3 (standard library). The Python module (`asterix/`) 
 - **Output format change**: `UPDATE=1 tests/run_tests.sh obj/main/release/asterix golden`, review
   `git diff tests/golden`, and regenerate the affected files of `install/sample_output` the same way
   (see `install/test/updatetests.sh`).
+- **Generated RE definition** (`asterix-specs-converter/expansions`): regenerate it with
+  `asterixexpansion2xml.py --base` (see `asterix-specs-converter/README.md`), never edit the RE item by hand.
 - **Definitions change** (`install/config`): regenerate `install/sample_output/filter.txt` with
   `asterix -L` and review the filtered outputs; check that `tests/data/filter_subset.txt` still names
   existing fields.

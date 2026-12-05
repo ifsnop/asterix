@@ -1,0 +1,33 @@
+
+
+-------------------------
+Data Block 1
+Category: 48
+Len: 40
+Timestamp: T
+HexData: 30002B
+Src IP: 0.0.0.0
+-------------------------
+Data Record 1
+Len: 40
+CRC: D1A383EA
+Source IP: 0.0.0.0
+Fspec: E9DF0302
+HexData: 680300091B094021B54CADFB254676DF482005E3DE39842E082EA0324020F505080100B1
+
+Item 010 : Data Source Identifier
+[ 68 03 ]
+	System Area Code: 104
+	System Identification Code: 3
+
+Item 220 : Aircraft Address
+[ 4C AD FB ]
+	AircraftAddress: 4CADFB
+
+Item 240 : Aircraft Identification
+[ 25 46 76 DF 48 20 ]
+	Characters 1-8 (coded on 6 bits each) defining target identification: ITY674  
+
+Item RE : Reserved Expansion Field
+[ 05 08 01 00 B1 ]
+	Extended Range Report: 65713 (256.6914062 NM)

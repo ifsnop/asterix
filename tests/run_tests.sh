@@ -4,7 +4,7 @@
 #
 # usage: tests/run_tests.sh [asterix binary] [section...]
 #   binary    default obj/main/release/asterix (make), relative to the repository root
-#   sections  golden consistency sql roundtrip inputs robustness cli (default: all)
+#   sections  golden consistency sql roundtrip inputs robustness cli specs (default: all)
 # environment:
 #   UPDATE=1      rewrite the golden files instead of comparing (review the diff before committing)
 #   TIMEOUT=n     seconds allowed per run in the robustness section (default 20)
@@ -18,7 +18,7 @@ cd "$(dirname "$0")/.." || exit 100
 ROOT=$(pwd)
 BIN=${1:-obj/main/release/asterix}
 shift 2>/dev/null
-SECTIONS=${*:-golden consistency sql roundtrip inputs robustness cli}
+SECTIONS=${*:-golden consistency sql roundtrip inputs robustness cli specs}
 case $BIN in /*) ;; *) BIN="$ROOT/$BIN" ;; esac
 [ -x "$BIN" ] || { echo "asterix binary not found: $BIN"; exit 100; }
 
@@ -262,6 +262,21 @@ print(len(recs), all(list(r) == ["CAT001"] for r in recs))')
         if cmp -s "$TMP/head.sql" "$TMP/schema.sql"; then ok "-Q $lf starts with the schema of -Q -L"
         else fail "-Q $lf does not start with the schema of -Q -L"; fi
     done
+}
+
+section_specs() {
+    echo "== RE definitions generated from asterix-specs JSON are up to date (asterix-specs-converter/expansions)"
+    local dir=asterix-specs-converter/expansions json xml r
+    while IFS='|' read -r json xml; do
+        case $json in ''|'#'*) continue ;; esac
+        if r=$(python3 asterix-specs-converter/asterixexpansion2xml.py "$dir/$json" --base "install/config/$xml" 2>&1 \
+                | diff "install/config/$xml" - 2>&1); then ok "specs $xml"
+        else fail "specs $xml: differs from $dir/$json, regenerate it with asterixexpansion2xml.py" "$r"; fi
+        if [ -f "asterix/config/$xml" ]; then
+            if cmp -s "install/config/$xml" "asterix/config/$xml"; then ok "specs asterix/config/$xml"
+            else fail "specs asterix/config/$xml differs from install/config/$xml"; fi
+        fi
+    done < "$dir/generated.txt"
 }
 
 for s in $SECTIONS; do "section_$s"; done
