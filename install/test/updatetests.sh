@@ -3,6 +3,11 @@
 exec="../../obj/main/release/asterix"
 config="../config/asterix.ini"
 
+# raw file input stamps the records with the wall-clock time (masked as in test.sh)
+mask_time () {
+	sed -E 's/("timestamp":)[0-9.]+/\1T/g; s/(Timestamp: )[0-9.]+/\1T/g'
+}
+
 echo Updating tests
 
 $exec -d $config -L > "../sample_output/filter.txt"
@@ -16,5 +21,7 @@ $exec -d $config -R -l -f ../sample_data/cat_001_002.pcap -LF ../sample_output/f
 $exec -d $config -P -f ../sample_data/cat_034_048.pcap -LF ../sample_output/filter.txt > "../sample_output/cat_034_048_filtered.txt"
 $exec -d $config -P -f ../sample_data/cat_034_048.pcap > "../sample_output/cat_034_048.txt"
 $exec -d $config -G -f ../sample_data/parsegps.gps > "../sample_output/parsegps.txt"
+$exec -d $config -j -f ../sample_data/cat048_ire.ast | mask_time > "../sample_output/cat048_ire_json.txt"
+$exec -d $config -f ../sample_data/cat048_ire.ast | mask_time > "../sample_output/cat048_ire.txt"
 
 echo Done

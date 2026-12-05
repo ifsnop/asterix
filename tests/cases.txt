@@ -8,6 +8,7 @@ oradis_pcap_001_002|-R -f install/sample_data/cat_001_002.pcap|
 raw_048|-f install/sample_data/cat048.raw|mask
 raw_062_065|-f install/sample_data/cat062cat065.raw|mask
 ast_021|-f install/sample_data/cat21_re.ast|mask
+ast_048_re|-f install/sample_data/cat048_ire.ast|mask
 gps_034_048|-G -f install/sample_data/parsegps.gps|
 raw_001_002|-f tests/data/cat_001_002.raw|mask
 oradis_001_002|-O -f tests/data/cat_001_002.oradis|mask

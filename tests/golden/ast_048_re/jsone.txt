@@ -1,0 +1,66 @@
+{"id":1,
+"cat":48,
+"length":40,
+"crc":"D1A383EA",
+"timestamp":T,
+"srcip":"0.0.0.0",
+"fspec":"E9DF0302",
+"hexdata":"680300091B094021B54CADFB254676DF482005E3DE39842E082EA0324020F505080100B1",
+"CAT048":{
+	"I010":{
+		"SAC":{"val"=104, "hex"="68", "name"="System Area Code"},
+		"SIC":{"val"=3, "hex"="03", "name"="System Identification Code"}},
+	"I140":{
+		"ToD":{"val"=18.2109375, "hex"="00091B", "name"="Time Of Day"}},
+	"I020":{
+		"TYP":{"val"=0, "hex"="09", "mask"="11100000", "name"="TYP", "meaning"="No detection"},
+		"SIM":{"val"=0, "hex"="09", "mask"="00010000", "name"="SIM", "meaning"="Actual target report"},
+		"RDP":{"val"=1, "hex"="09", "mask"="00001000", "name"="RDP", "meaning"="Report from RDP Chain 2"},
+		"SPI":{"val"=0, "hex"="09", "mask"="00000100", "name"="SPI", "meaning"="Absence of SPI"},
+		"RAB":{"val"=0, "hex"="09", "mask"="00000010", "name"="RAB", "meaning"="Report from aircraft transponder"},
+		"FX":{"val"=1, "hex"="09", "mask"="00000001", "name"="FX", "meaning"="Extension into first extent"},
+		"TST":{"val"=0, "hex"="40", "mask"="10000000", "name"="TST", "meaning"="Real target report"},
+		"spare":{"val"=1, "hex"="40", "mask"="01000000", "name"="spare bit set to 0"},
+		"XPP":{"val"=0, "hex"="40", "mask"="00100000", "name"="XPP", "meaning"="No X-Pulse present"},
+		"ME":{"val"=0, "hex"="40", "mask"="00010000", "name"="ME", "meaning"="Default"},
+		"MI":{"val"=0, "hex"="40", "mask"="00001000", "name"="MI", "meaning"="Default"},
+		"FOEFRI":{"val"=0, "hex"="40", "mask"="00000110", "name"="FOE/FRI", "meaning"="No mode 4 interrogation"},
+		"FX":{"val"=0, "hex"="40", "mask"="00000001", "name"="FX", "meaning"="End of Data Item"}},
+	"I070":{
+		"V":{"val"=0, "hex"="21", "mask"="10000000", "name"="V", "meaning"="Code validated"},
+		"G":{"val"=0, "hex"="21", "mask"="01000000", "name"="G", "meaning"="Default"},
+		"L":{"val"=1, "hex"="21", "mask"="00100000", "name"="L", "meaning"="Smoothed Mode-3/A code as provided by a local tracker"},
+		"spare":{"val"=0, "hex"="21", "mask"="00010000", "name"="spare bit set to 0"},
+		"Mode3A":{"val"="0665", "hex"="21B5", "mask"="0000111111111111", "name"="Mode-3/A reply code"}},
+	"I220":{
+		"ACAddr":{"val"="4CADFB", "hex"="4CADFB", "name"="AircraftAddress"}},
+	"I240":{
+		"TId":{"val"="ITY674  ", "hex"="254676DF4820", "name"="Characters 1-8 (coded on 6 bits each) defining target identification"}},
+	"I161":{
+		"Tn":{"val"=1507, "hex"="05E3", "mask"="0000111111111111", "name"="Track Number"}},
+	"I042":{
+		"X":{"val"=-67.5546875, "hex"="DE39", "name"="X component"},
+		"Y":{"val"=-247.6406250, "hex"="842E", "name"="Y component"}},
+	"I200":{
+		"CGS":{"val"=460.1074219, "hex"="082E", "name"="Calculated groundspeed"},
+		"CHdg":{"val"=225.2746582, "hex"="A032", "name"="Calculated heading"}},
+	"I170":{
+		"CNF":{"val"=0, "hex"="40", "mask"="10000000", "name"="CNF", "meaning"="Confirmed Track"},
+		"RAD":{"val"=2, "hex"="40", "mask"="01100000", "name"="RAD", "meaning"="SSR/ModeS Track"},
+		"DOU":{"val"=0, "hex"="40", "mask"="00010000", "name"="DOU", "meaning"="Normal confidence"},
+		"MAH":{"val"=0, "hex"="40", "mask"="00001000", "name"="MAH", "meaning"="No horizontal man. sensed"},
+		"CDM":{"val"=0, "hex"="40", "mask"="00000110", "name"="CDM", "meaning"="Maintaining"},
+		"FX":{"val"=0, "hex"="40", "mask"="00000001", "name"="FX", "meaning"="End of Data Item"}},
+	"I230":{
+		"COM":{"val"=1, "hex"="20", "mask"="11100000", "name"="COM"},
+		"STAT":{"val"=0, "hex"="20", "mask"="00011100", "name"="STAT"},
+		"SI":{"val"=0, "hex"="20", "mask"="00000010", "name"="SI/II Transponder Capability", "meaning"="SI-Code Capable"},
+		"spare":{"val"=0, "hex"="20", "mask"="00000001", "name"="spare bit set to 0"},
+		"ModeSSSC":{"val"=1, "hex"="F5", "mask"="10000000", "name"="ModeS Specific Service Capability", "meaning"="Yes"},
+		"ARC":{"val"=1, "hex"="F5", "mask"="01000000", "name"="Altitude reporting capability", "meaning"="25ft resolution"},
+		"AIC":{"val"=1, "hex"="F5", "mask"="00100000", "name"="Aircraft identification capability", "meaning"="Yes"},
+		"BDS16":{"val"=1, "hex"="F5", "mask"="00010000", "name"="BDS 1,0 bit 16"},
+		"BDS37":{"val"=5, "hex"="F5", "mask"="00001111", "name"="BDS 1,0 bits 37/40"}},
+	"IRE":{
+		"ERR":{
+		"ERR":{"val"=256.6914062, "hex"="0100B1", "name"="Extended Range Report"}}}}},

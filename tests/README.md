@@ -8,8 +8,8 @@ A change is ready when all jobs are green; when a golden output changes on purpo
 
 | What | Where | Catches |
 |---|---|---|
-| Expected outputs (legacy) | `install/test/test.sh` | changes in 11 reference outputs, memory leaks (valgrind) |
-| Golden outputs | `tests/run_tests.sh` section `golden` | any change in any output format: 13 inputs (`tests/cases.txt`) × 9 formats (`-Q` without its schema) × with/without `-LF` |
+| Expected outputs (legacy) | `install/test/test.sh` | changes in 13 reference outputs, memory leaks (valgrind) |
+| Golden outputs | `tests/run_tests.sh` section `golden` | any change in any output format: 14 inputs (`tests/cases.txt`) × 9 formats (`-Q` without its schema) × with/without `-LF` |
 | Consistency | `tests/tools/check_outputs.py` | `-jx` fields whose hex/mask/pos/val do not match the record bytes, wrong crc or fspec, duplicate keys; `-j`, `-jh`, `-je`, text and XML disagreeing with `-jx` |
 | MySQL output (`-Q`) | `tests/tools/check_sql.py` (section `sql`), `tests/sql/load_mysql.sh` | `-Q` rows or values that differ from `-j`, columns missing from the schema; SQL that MySQL 8 rejects, row counts that differ from `-j` records, example queries of `SQL.md` whose results changed (`tests/sql/doc_queries.expected`) |
 | Write-back | `tests/tools/roundtrip.py` | `-jx` values that cannot be edited with `hexdata[pos..] = (hex & ~mask) \| (value & mask)` and decoded back |

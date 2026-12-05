@@ -1,0 +1,97 @@
+
+
+-------------------------
+Data Block 1
+Category: 48
+Len: 40
+Timestamp: T
+HexData: 30002B
+Src IP: 0.0.0.0
+-------------------------
+Data Record 1
+Len: 40
+CRC: D1A383EA
+Source IP: 0.0.0.0
+Fspec: E9DF0302
+HexData: 680300091B094021B54CADFB254676DF482005E3DE39842E082EA0324020F505080100B1
+
+Item 010 : Data Source Identifier
+[ 68 03 ]
+	System Area Code: 104
+	System Identification Code: 3
+
+Item 140 : Time Of Day
+[ 00 09 1B ]
+	Time Of Day: 2331 (18.2109375 s)
+
+Item 020 : Target Report Descriptor
+[ 09 40 ]
+	TYP: 0 (No detection)
+	SIM: 0 (Actual target report)
+	RDP: 1 (Report from RDP Chain 2)
+	SPI: 0 (Absence of SPI)
+	RAB: 0 (Report from aircraft transponder)
+	FX: 1 (Extension into first extent)
+	TST: 0 (Real target report)
+	spare bit set to 0: 1
+	Warning: Value should be set to 0
+	XPP: 0 (No X-Pulse present)
+	ME: 0 (Default)
+	MI: 0 (Default)
+	FOE/FRI: 0 (No mode 4 interrogation)
+	FX: 0 (End of Data Item)
+
+Item 070 : Mode-3/A Code
+[ 21 B5 ]
+	V: 0 (Code validated)
+	G: 0 (Default)
+	L: 1 (Smoothed Mode-3/A code as provided by a local tracker)
+	spare bit set to 0: 0
+	Mode-3/A reply code: 0665
+
+Item 220 : Aircraft Address
+[ 4C AD FB ]
+	AircraftAddress: 4CADFB
+
+Item 240 : Aircraft Identification
+[ 25 46 76 DF 48 20 ]
+	Characters 1-8 (coded on 6 bits each) defining target identification: ITY674  
+
+Item 161 : Track Number
+[ 05 E3 ]
+	Track Number: 1507
+
+Item 042 : Calculated Position in Cartesian Coordinates
+[ DE 39 84 2E ]
+	X component: -8647 (-67.5546875 NM)
+	Y component: -31698 (-247.6406250 NM)
+
+Item 200 : Calculated Track Velocity in Polar Coordinates
+[ 08 2E A0 32 ]
+	Calculated groundspeed: 2094 (460.1074219 kt)
+	Calculated heading: 41010 (225.2746582 deg)
+
+Item 170 : Track Status
+[ 40 ]
+	CNF: 0 (Confirmed Track)
+	RAD: 2 (SSR/ModeS Track)
+	DOU: 0 (Normal confidence)
+	MAH: 0 (No horizontal man. sensed)
+	CDM: 0 (Maintaining)
+	FX: 0 (End of Data Item)
+
+Item 230 : Comm capability
+[ 20 F5 ]
+	COM: 1
+	STAT: 0
+	SI/II Transponder Capability: 0 (SI-Code Capable)
+	spare bit set to 0: 0
+	ModeS Specific Service Capability: 1 (Yes)
+	Altitude reporting capability: 1 (25ft resolution)
+	Aircraft identification capability: 1 (Yes)
+	BDS 1,0 bit 16: 1
+	BDS 1,0 bits 37/40: 5
+
+Item RE : Reserved Expansion Field
+[ 05 08 01 00 B1 ]
+	Extended Range Report: 65713 (256.6914062 NM)

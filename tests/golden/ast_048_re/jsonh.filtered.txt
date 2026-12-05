@@ -1,0 +1,19 @@
+{"id":1,
+"cat":48,
+"length":40,
+"crc":"D1A383EA",
+"timestamp":T,
+"srcip":"0.0.0.0",
+"fspec":"E9DF0302",
+"hexdata":"680300091B094021B54CADFB254676DF482005E3DE39842E082EA0324020F505080100B1",
+"CAT048":{
+	"I010":{
+		"SAC":104,
+		"SIC":3},
+	"I220":{
+		"ACAddr":"4CADFB"},
+	"I240":{
+		"TId":"ITY674  "},
+	"IRE":{
+		"ERR":{
+		"ERR":256.6914062}}}},
