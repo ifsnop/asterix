@@ -405,5 +405,9 @@ CAT048: new definition asterix_cat048_1_21_RE_1_13.xml, the 1.21 items plus the 
            asterix_cat048_1_21.xml (kept), so records with RE print its fields instead of opaque bytes
            ("IRE":{"ERR":{"ERR":256.6914062}} instead of "IRE":[{"VAL":8},...]) and -L lists CAT048:IRE fields.
            The Python package carries the same file in place of its 1.21 copy.
+New asterix-specs-converter/asterixexpansion2xml.py: converts a Reserved Expansion Field definition in the
+           current asterix-specs JSON format into the RE DataItem of a category XML (--base: copy of the file
+           with its RE replaced). The JSON sources are in asterix-specs-converter/expansions and
+           tests/run_tests.sh (section specs) checks that the committed definitions match them.
 Tests: cat048_ire.ast sample (CAT048 record with RE) in install/test (json, text, valgrind; timestamps masked)
            and in tests/cases.txt (golden outputs of every format), CAT048:IRE:ERR in the -LF subset

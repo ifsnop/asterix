@@ -1208,12 +1208,12 @@
     <!--
         Reserved Expansion Field, Monoradar Target Reports Appendix A: Reserved Expansion Field
         Edition 1.13 (2024-12-01). Generated from the asterix-specs JSON definition
-        (asterixcat048_annexA_v1.13_definition.json).
+        (asterixcat048_annexA_v1.13_definition.json) by asterix-specs-converter/asterixexpansion2xml.py: do not edit by hand.
     -->
     <DataItem id="RE">
         <DataItemName>Reserved Expansion Field</DataItemName>
-        <DataItemDefinition>Reserved Expansion Field of ASTERIX Cat 048 (Monoradar Target Reports), Appendix A edition 1.13</DataItemDefinition>
-        <DataItemFormat desc="One byte length field, followed by a one byte items indicator and the encoded items.">
+        <DataItemDefinition>Reserved Expansion Field of ASTERIX Cat 048, Monoradar Target Reports Appendix A: Reserved Expansion Field, edition 1.13</DataItemDefinition>
+        <DataItemFormat desc="One byte length field, followed by the items indicator and the encoded items.">
             <Explicit>
                 <Compound>
                     <Variable>
